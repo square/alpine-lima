@@ -19,11 +19,13 @@ jobs:
     timeout-minutes: 60
 
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v2.8.0
         with:
           fetch-depth: 1
           submodules: recursive
           persist-credentials: false
+      - name: Verify actions.lock
+        uses: github/gh-actions-lock@verify/v0.5.1
 
       - name: Install the arm64 emulator for binfmt_misc
         run: |
