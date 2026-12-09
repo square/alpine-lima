@@ -5,6 +5,8 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/release.yml':
         - 'actions/checkout@v2.8.0'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.8.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v2.8.0':
